@@ -17,7 +17,7 @@ import java.util.List;
 @RequiredArgsConstructor
 public class RankingService {
 
-    private final CardRankingRepository cardRankingRepository
+    private final CardRankingRepository cardRankingRepository;
     private final TarotReadingRepository tarotReadingRepository;
 
     @Transactional(readOnly = true)
